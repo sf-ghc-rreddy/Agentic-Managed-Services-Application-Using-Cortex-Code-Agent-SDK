@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables — never commit this
+.env
+
+# Snowflake SDK connection logs
+*.log
+snowflake.log
+
+# Private keys (SPCS JWT auth)
+*.pem
+
+# OS / editor artifacts
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# TypeScript build info
+*.tsbuildinfo
